@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h3>원그리기</h3>
+    <canvas
+      id="box"
+      width="300"
+      height="150"
+      style="border: 1px solid #ccc"
+    ></canvas>
+    <script>
+      let canvas = document.querySelector("#box");
+      let ctx = canvas.getContext("2d");
+      ctx.beginPath();
+      ctx.arc(150, 75, 50, Math.PI * 0.5, Math.PI * 2);
+      ctx.strokeStyle = "red";
+      ctx.stroke();
+      ctx.linewidth = 1;
+      ctx.fillStyle = "orange"; //면색
+      ctx.fill(); //면색 채우기
+    </script>
+  </body>
+</html>
+<!--
+ctx.arc(x,y,radius,시작각도,끝각도)
+
+-->

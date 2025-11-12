@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h3>직선그리기</h3>
+    <canvas
+      id="line"
+      width="300"
+      height="150"
+      style="border: 1px solid #ccc"
+    ></canvas>
+    <script>
+      let canvas = document.querySelector("#line");
+      let ctx = canvas.getContext("2d");
+      ctx.beginPath(); // 시작
+      ctx.moveTo(30, 10); //시작점
+      ctx.lineTo(270, 10); //2번째 점
+      ctx.strokeStyle = "red"; // 선 색
+      ctx.lineWidth = 3; //선 굵기
+      ctx.stroke(); // 선 그리기
+    </script>
+  </body>
+</html>
+<!--
+<canvas>는 html안에 그림을 그릴 수 있는 도화지 역할
+    그 위에 javascript로 그림을 그림
+    선,원,글자,이미지,그래프 가능
+    getContext("2d") : 2d 그림모드 설정
+
+-->

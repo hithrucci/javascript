@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      .line {
+        width: 500px;
+        height: 500px;
+        position: relative;
+      }
+      svg {
+        position: absolute;
+        left: 0px;
+        top: 0px;
+      }
+      .cls-1 {
+        fill: none;
+        stroke: palevioletred;
+        stroke-dasharray: 0 0 2 2;
+        stroke-dashoffset: 2250;
+        stroke-miterlimit: 10;
+        stroke-width: 6px;
+        animation: dash 10s infinite linear;
+      }
+      .cls-2 {
+        fill: none;
+        stroke: purple;
+        stroke-dasharray: 0 0 2 2;
+        stroke-dashoffset: 2200;
+        stroke-miterlimit: 10;
+        stroke-width: 6px;
+        animation: dash 10s infinite linear;
+      }
+      @keyframes dash {
+        100% {
+          stroke-dashoffset: 0;
+        }
+        0% {
+          /* stroke-dashoffset: 1000; */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="line">
+      <svg viewBox="0 0 300.72 202.11">
+        <rect
+          class="cls-1"
+          x="2"
+          y="2"
+          width="296.72"
+          height="198.11"
+          rx="12"
+          ry="12"
+        />
+      </svg>
+      <svg viewBox="0 0 300.72 202.11">
+        <rect
+          class="cls-2"
+          x="2"
+          y="2"
+          width="296.72"
+          height="198.11"
+          rx="12"
+          ry="12"
+        />
+      </svg>
+    </div>
+    <script>
+      let paths = document.querySelectorAll("div .cls-1");
+      //   console.log(paths);
+      paths.forEach((path) => {
+        let length = path.getTotalLength();
+        console.log(length);
+      });
+    </script>
+  </body>
+</html>

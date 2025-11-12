@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .circle {
+        width: 200px;
+        height: 200px;
+        margin: 50px auto;
+        position: relative;
+      }
+      .bg {
+        position: absolute;
+
+        width: 100%;
+        height: 100%;
+        background-color: #ccc;
+        left: 0px;
+        top: 0px;
+        z-index: -1;
+        border-radius: 100px;
+      }
+      .cls-1 {
+        fill: none;
+        stroke: #ee1c4e;
+        stroke-miterlimit: 100;
+        stroke-width: 16px;
+        stroke-dasharray: 1000;
+        stroke-dashoffset: 1000;
+        animation: dash 5s infinite linear;
+        stroke-linecap: round;
+      }
+      @keyframes dash {
+        100% {
+          stroke-dashoffset: 0;
+        }
+        0% {
+          stroke-dashoffset: -1000;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="circle">
+      <svg
+        id="Layer_1"
+        data-name="Layer 1"
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 296 296"
+      >
+        <circle class="cls-1" cx="148" cy="148" r="140" />
+      </svg>
+      <div class="bg"></div>
+    </div>
+  </body>
+</html>
